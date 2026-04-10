@@ -2,7 +2,7 @@
 Project praktikum Minggu 3 - Flexbox Mastery.
 
 ## 📸 Preview
-https://github.com/user-attachments/assets/156377c4-be1a-4d4e-a66e-68decd28c208
+Screenshot.png
 
 
 
