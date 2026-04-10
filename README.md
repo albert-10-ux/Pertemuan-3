@@ -2,10 +2,7 @@
 Project praktikum Minggu 3 - Flexbox Mastery.
 
 ## 📸 Preview
-Screenshot.png
-
-
-
+![Screenshot](https://github.com/user-attachments/assets/ce7443ee-1370-4685-a9e3-662505ed413e)
 ## 🛠️ Features
 - Responsive Grid Layout
 - Absolute Positioned Sale Badge
